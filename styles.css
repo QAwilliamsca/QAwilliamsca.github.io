@@ -68,7 +68,7 @@ h2 { font-size: clamp(30px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.03
 .fly-on .work-list { display: none; }
 .fly-on .fly { display: block; }
 .fly-on section.work { padding-bottom: 0; }
-.fly-track { height: 420vh; position: relative; }
+.fly-track { height: 540vh; position: relative; }
 .fly-stage { position: sticky; top: 60px; height: calc(100vh - 60px); overflow: hidden; perspective: 1000px; perspective-origin: 50% 45%;
   background: radial-gradient(ellipse at 50% 45%, rgba(61, 123, 255, 0.16), transparent 60%); }
 .fly-stage::before { content: ""; position: absolute; inset: 0; pointer-events: none;

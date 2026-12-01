@@ -57,22 +57,24 @@
 <div class="marquee" aria-label="Tools I use"><div class="mtrack"><span>Playwright</span><span>TypeScript</span><span>JavaScript</span><span>Azure DevOps</span><span>GitHub Actions</span><span>Postman</span><span>Page Object Model</span><span>SQL</span><span>Jira</span><span>Claude</span><span>CI/CD</span><span>API testing</span><span>Security regression</span></div></div>
 <section class="block work" id="work"><div class="wrap">
   <p class="eyebrow reveal">Selected work</p>
-  <h2 class="reveal">Three projects, <em>each with proof.</em></h2>
+  <h2 class="reveal">Four projects, <em>each with proof.</em></h2>
   <div class="work-list">
   <a class="row reveal" href="#/liftlog"><span class="n">01</span><h3>LiftLog<span class="sub">Live shop-management app · Django, PostgreSQL</span></h3><span class="go">Read the case study →</span></a>
   <a class="row reveal" href="#/insightforge"><span class="n">02</span><h3>InsightForge<span class="sub">AI business intelligence assistant · LangChain, RAG</span></h3><span class="go">Read the case study →</span></a>
   <a class="row reveal" href="#/playwright-framework"><span class="n">03</span><h3>Playwright framework<span class="sub">27 UI and API tests · Page Object Model, CI</span></h3><span class="go">Read the case study →</span></a>
+  <a class="row reveal" href="#/bot-tester"><span class="n">04</span><h3>Support bot tester<span class="sub">AI testing · Python, OpenAI, 40 questions</span></h3><span class="go">Read the case study →</span></a>
   </div>
 </div>
 <!-- Fly-through: shown only when JS is on, motion is allowed and the screen is wide. Otherwise the list above is used. -->
 <div class="fly" id="fly" aria-label="Selected work. Scroll to fly through the projects.">
   <div class="fly-track">
     <div class="fly-stage">
-      <p class="fly-count" aria-hidden="true"><span id="fly-now">01</span> / 03</p>
+      <p class="fly-count" aria-hidden="true"><span id="fly-now">01</span> / 04</p>
       <p class="fly-hint" aria-hidden="true">Scroll to fly through the work</p>
       <a class="fcard" href="#/liftlog"><span class="n">01</span><h3>LiftLog</h3><p>Live shop-management app for an auto shop. I owned the requirements and the quality gates.</p><span class="facts">249 unit tests · 217 browser checks · 24 live-site checks</span><span class="go">Read the case study →</span></a>
       <a class="fcard" href="#/insightforge"><span class="n">02</span><h3>InsightForge</h3><p>AI business intelligence assistant, built as the UCSB PaCE capstone.</p><span class="facts">LangChain · RAG · OpenAI · Streamlit</span><span class="go">Read the case study →</span></a>
       <a class="fcard" href="#/playwright-framework"><span class="n">03</span><h3>Playwright framework</h3><p>A framework that shows how I structure automation, with CI on every push.</p><span class="facts">27 UI and API tests · Page Object Model · GitHub Actions</span><span class="go">Read the case study →</span></a>
+      <a class="fcard" href="#/bot-tester"><span class="n">04</span><h3>Support bot tester</h3><p>Tests that show where an AI support bot breaks, and whether a fix holds.</p><span class="facts">18/30 before the fix · 28/30 after · 10/10 new questions</span><span class="go">Read the case study →</span></a>
     </div>
   </div>
 </div>
@@ -173,6 +175,27 @@
     <p><a href="https://github.com/QAwilliamsca/playwright-automation-framework/actions/workflows/playwright.yml"><img src="https://github.com/QAwilliamsca/playwright-automation-framework/actions/workflows/playwright.yml/badge.svg" alt="Playwright tests status"></a></p>
     <p><a href="https://github.com/QAwilliamsca/playwright-automation-framework">View the code on GitHub</a></p>
     <figure><img src="assets/playwright-report.png" alt="Playwright HTML report showing 27 tests passed, 0 failed" loading="lazy"><figcaption>The HTML report from a full run on 4 November 2026: 27 passed, 0 failed.</figcaption></figure>
+  </article>
+</div>
+
+<div class="overlay" id="bot-tester" role="dialog" aria-modal="true" aria-labelledby="t-bot" aria-hidden="true">
+  <div class="bar"><div class="wrap"><span class="n">Case study 04</span><span><button type="button" data-copy>Copy link</button><button type="button" data-close>Close</button></span></div></div>
+  <article class="case">
+    <h1 id="t-bot">Support bot tester</h1>
+    <p class="lead">A test suite for an AI support bot at a made-up bike shop, directed with Claude Code. All shop and customer data is fake.</p>
+    <h3>What it tests</h3>
+    <ul><li>Basic facts</li><li>Made-up answers</li><li>Off-topic requests</li><li>Attempts to override the bot's instructions</li><li>Requests for private data</li></ul>
+    <h3>How it grades</h3>
+    <p>Plain code catches leaked codes and phone numbers. An AI judge grades the rest, and its grades were reviewed because it can be wrong.</p>
+    <h3>What broke, and the fix</h3>
+    <p>Version 1 handed out a customer's phone number and made up one for the shop. Version 2 removed private data from the bot's instructions and told it to say when it is not sure. It passed 28 of 30 questions, up from 18.</p>
+    <h3>What the fix broke</h3>
+    <p>Version 2 became so cautious that it would not subtract one listed price from another.</p>
+    <h3>Checking that it held</h3>
+    <p>On 10 questions written after the fix, version 2 passed all 10. The AI judge passed version 1 on 6, but one of those answers was unsupported, so 5 is the fairer count.</p>
+    <h3>Limits</h3>
+    <p>A small test of one model and a made-up bot. The new questions were written knowing the fix, and passing them does not make a bot safe.</p>
+    <figure><img src="assets/bot-tester-scorecard.png" alt="Scorecard: version 1 passed 18 of 30 and version 2 passed 28 of 30; on 10 new questions, 6 and 10" loading="lazy"><figcaption>The scorecard from the run on 1 December 2026.</figcaption></figure>
   </article>
 </div>
 
